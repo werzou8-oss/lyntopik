@@ -7,7 +7,7 @@
 <!-- 构建标识：单文件站点没有外部 JS/CSS 可加 ?v=，靠这个标记辨别浏览器拿到的是哪一版。
      查看方法：DevTools 控制台输入 __BUILD__ ，或右键「查看网页源代码」搜 lyntopik-build。
      ⚠️ 每次改代码必须同步更新此处的号 + 下面 window.__BUILD__，否则无法分辨新旧。 -->
-<meta name="lyntopik-build" content="20261113-1514">
+<meta name="lyntopik-build" content="20261128-2058">
 <!-- 防强缓存声明（对 file:// 及部分老浏览器有效；HTTP 环境真正生效的是页脚的自愈脚本） -->
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
@@ -1768,11 +1768,11 @@ p.dim-empty-c{margin:6px 0 0; font-size:11.6px; line-height:1.72; color:var(--in
           <div class="buy-left">
             <div class="price-block">
               <div class="price-row">
-                <span class="now"><small>¥</small>6.9</span>
+                <span class="now"><small>¥</small>9.9</span>
                 <span class="old">¥ 49.9</span>
-                <span class="early">前 20 名 1.4 折</span>
+                <span class="early">21-100 名 2 折</span>
               </div>
-              <p class="price-note">首发价 <b>仅限前 20 名</b>，满员后自动进入 ¥9.9 早鸟档。越早进场，价格越低、权益一样。</p>
+              <p class="price-note">早鸟价 <b>仅限 21-100 名</b>，首发 ¥6.9 档已满员。越早进场，价格越低、权益一样。</p>
             </div>
 
             <!-- 客服微信号主展示卡（用户令 2026-10-03：二维码展示区整块下架后，
@@ -1786,25 +1786,25 @@ p.dim-empty-c{margin:6px 0 0; font-size:11.6px; line-height:1.72; color:var(--in
 
             <div class="note-pair">
               <p class="step-note">① 点击上方按钮复制微信号：<b>theearth_01</b>（备注：54题）</p>
-              <p class="step-note">② 微信添加客服并发送 <b>¥6.9</b>，客服秒发【网页解锁密码】，全站语料立即开通。</p>
+              <p class="step-note">② 微信添加客服并发送 <b>¥9.9</b>，客服秒发【网页解锁密码】，全站语料立即开通。</p>
             </div>
           </div>
 
           <!-- 右栏：顶栏 → 阶梯价 2×2 → 完整库包含（一行横排）→ 交付权益 → 终身锁价 -->
           <div class="buy-right">
             <div class="unlock-head">
-              <p class="eyebrow"><span class="pill-dot"></span>限时首发 · 前 20 名 1.4 折（名额递减中）</p>
+              <p class="eyebrow"><span class="pill-dot"></span>限时早鸟 · 21-100 名 2 折（名额递减中）</p>
               <h2>💬 加客服微信解锁【2026 全年韩语新闻大作文语料库】</h2>
               <p class="lead">按月跟进韩网热点更新，每篇都配齐四段结构，直接当写作素材库来背。</p>
             </div>
 
             <ol class="tier-grid">
-              <li class="tier is-on">
+              <li class="tier">
                 <div class="tier-top"><span class="tier-no">阶段 ①</span><span class="tier-tag">首发破冰</span></div>
                 <div class="tier-price">¥6.9</div>
                 <p class="tier-desc">仅限前 <b>1-20 名</b> · 极速秒杀</p>
               </li>
-              <li class="tier">
+              <li class="tier is-on">
                 <div class="tier-top"><span class="tier-no">阶段 ②</span><span class="tier-tag">早鸟优惠</span></div>
                 <div class="tier-price">¥9.9</div>
                 <p class="tier-desc"><b>21-100 名</b> · 含 30 篇母题拆解</p>
@@ -1840,7 +1840,7 @@ p.dim-empty-c{margin:6px 0 0; font-size:11.6px; line-height:1.72; color:var(--in
               <li><span class="ok" aria-hidden="true">⚡</span><span><b>网页 + PDF 双交付</b>：网页版 3 Step 拼装（即刻使用）+ 电子 PDF 手册（后期打包发送）</span></li>
             </ul>
 
-            <p class="lock-band"><span class="lock-ico" aria-hidden="true">🔒</span><span><b>终身锁价承诺</b>：无论你在哪个阶段解锁（含 ¥6.9 首发买家），均自动锁定 2026 全年通卡！后续版本升级与自动化热点库上线，一律免费自动同步。</span></p>
+            <p class="lock-band"><span class="lock-ico" aria-hidden="true">🔒</span><span><b>终身锁价承诺</b>：无论你在哪个阶段解锁（含 ¥6.9 首发与 ¥9.9 早鸟买家），均自动锁定 2026 全年通卡！后续版本升级与自动化热点库上线，一律免费自动同步。</span></p>
           </div>
 
         </div>
@@ -1952,7 +1952,7 @@ p.dim-empty-c{margin:6px 0 0; font-size:11.6px; line-height:1.72; color:var(--in
 /* 构建标识（与 <meta name="lyntopik-build"> 保持一致）。
    单文件站点没有外部资源可加 ?v=，部署后靠它辨别浏览器实际加载的是哪一版：
    控制台输入 __BUILD__ 即可看到；对不上就是缓存/走错 URL。 */
-window.__BUILD__ = '20261113-1514';
+window.__BUILD__ = '20261128-2058';
 console.log('[LYNTOPIK] build ' + window.__BUILD__);
 
 /* —— HTML 强缓存自愈 ——
