@@ -7,7 +7,7 @@
 <!-- 构建标识：单文件站点没有外部 JS/CSS 可加 ?v=，靠这个标记辨别浏览器拿到的是哪一版。
      查看方法：DevTools 控制台输入 __BUILD__ ，或右键「查看网页源代码」搜 lyntopik-build。
      ⚠️ 每次改代码必须同步更新此处的号 + 下面 window.__BUILD__，否则无法分辨新旧。 -->
-<meta name="lyntopik-build" content="20261128-2238">
+<meta name="lyntopik-build" content="20261128-2342">
 <!-- 防强缓存声明（对 file:// 及部分老浏览器有效；HTTP 环境真正生效的是页脚的自愈脚本） -->
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
@@ -1807,17 +1807,17 @@ p.dim-empty-c{margin:6px 0 0; font-size:11.6px; line-height:1.72; color:var(--in
               <li class="tier is-on">
                 <div class="tier-top"><span class="tier-no">阶段 ②</span><span class="tier-tag">早鸟优惠</span></div>
                 <div class="tier-price">¥9.9</div>
-                <p class="tier-desc"><b>21-100 名</b> · 含 30 篇母题拆解</p>
+                <p class="tier-desc"><b>21-100 名</b> · 含 100 篇精读拆解</p>
               </li>
               <li class="tier">
                 <div class="tier-top"><span class="tier-no">阶段 ③</span><span class="tier-tag">题库扩充</span></div>
                 <div class="tier-price">¥16.9</div>
-                <p class="tier-desc"><b>100 名后</b> · 题库扩至 50+ 篇</p>
+                <p class="tier-desc"><b>100 名后</b> · 题库扩至 100+ 篇（持续扩充）</p>
               </li>
               <li class="tier">
                 <div class="tier-top"><span class="tier-no">阶段 ④</span><span class="tier-tag">自动化库</span></div>
                 <div class="tier-price">¥39.9</div>
-                <p class="tier-desc">Python 每月热点自动追踪上线</p>
+                <p class="tier-desc">100+ 篇全量库 · 每月热点自动追踪上线</p>
               </li>
             </ol>
 
@@ -1870,7 +1870,7 @@ p.dim-empty-c{margin:6px 0 0; font-size:11.6px; line-height:1.72; color:var(--in
     <p class="lock-emoji" aria-hidden="true">🔒</p>
     <p class="lock-brand">TOPIK 54 拆解工作台</p>
     <h3 id="lock-title">该分类为【2026 早鸟通卡用户】专属</h3>
-    <p class="lock-desc">输入解锁码立即开通全站 <b>30+ 篇</b>语料库</p>
+    <p class="lock-desc">输入解锁码立即开通全站 <b>100+ 篇</b>语料库</p>
     <p class="lock-tip" id="lock-tip">🔒 请输入您的个人专属早鸟解锁码（一机一码，请勿泄露给他人）</p>
     <div class="lock-warn" id="lock-warn" role="alert" hidden></div>
     <div class="lock-code">
@@ -1952,7 +1952,7 @@ p.dim-empty-c{margin:6px 0 0; font-size:11.6px; line-height:1.72; color:var(--in
 /* 构建标识（与 <meta name="lyntopik-build"> 保持一致）。
    单文件站点没有外部资源可加 ?v=，部署后靠它辨别浏览器实际加载的是哪一版：
    控制台输入 __BUILD__ 即可看到；对不上就是缓存/走错 URL。 */
-window.__BUILD__ = '20261128-2238';
+window.__BUILD__ = '20261128-2342';
 console.log('[LYNTOPIK] build ' + window.__BUILD__);
 
 /* —— HTML 强缓存自愈 ——
@@ -2090,7 +2090,7 @@ const KEYWORDS = [
 ];
 
 /* 锁定分类的解锁提示（统一口径） */
-const LOCK_TIP = '该分类为【2026 早鸟通卡用户】专属，输入解锁码或联系客服解锁全站 30+ 篇语料库';
+const LOCK_TIP = '该分类为【2026 早鸟通卡用户】专属，输入解锁码或联系客服解锁全站 100+ 篇语料库';
 
 /* ===========================================================================
    一机一码 · 早鸟解锁码（卡密） —— 数据层隔离版
@@ -8799,7 +8799,7 @@ function init(){
           finishUnlock(r.code || normalizeCode(raw),
             r.status === 'activated' ? '🎉 激活成功，已绑定本机，全站语料库已开放'
             : r.status === 'ok'      ? '🎉 欢迎回来，已为你解锁'
-            : '🎉 解锁成功，全站 30+ 篇语料库已开放');
+            : '🎉 解锁成功，全站 100+ 篇语料库已开放');
           return;
         }
         if (r.status === 'other_device'){     /* 已绑定到别的设备 → 警告，绝不解锁 */
